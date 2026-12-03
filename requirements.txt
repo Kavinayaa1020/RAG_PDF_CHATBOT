@@ -1,0 +1,7 @@
+streamlit
+pypdf
+transformers<5
+sentence-transformers<4
+faiss-cpu
+google-genai
+python-dotenv
